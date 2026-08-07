@@ -1,1 +1,481 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DigMarketNow — Agencia de Marketing Digital</title>
+<meta name="description" content="Agencia de marketing digital: SEO, redes sociales, publicidad online, diseño web y analítica. Hacemos crecer tu negocio con estrategias medibles.">
+<link rel="canonical" href="https://digmarketnow.com/">
+<meta name="robots" content="index, follow">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://digmarketnow.com/">
+<meta property="og:title" content="DigMarketNow — Agencia de Marketing Digital">
+<meta property="og:description" content="SEO, redes sociales, publicidad online, diseño web y analítica. Estrategias medibles para hacer crecer tu negocio.">
+<meta property="og:image" content="https://digmarketnow.com/og-image.jpg">
+<meta property="og:locale" content="es_ES">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DigMarketNow — Agencia de Marketing Digital">
+<meta name="twitter:description" content="SEO, redes sociales, publicidad online, diseño web y analítica.">
+<meta name="twitter:image" content="https://digmarketnow.com/og-image.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "DigMarketNow",
+  "url": "https://digmarketnow.com/",
+  "description": "Agencia de marketing digital especializada en SEO, redes sociales, publicidad online, diseño web y analítica.",
+  "email": "hola@digmarketnow.com",
+  "telephone": "+00 000 000 000",
+  "priceRange": "$$",
+  "areaServed": "Worldwide",
+  "sameAs": []
+}
+</script>
+
+<style>
+:root{
+  --bg:#ffffff;
+  --bg-alt:#f5f7fb;
+  --card:#ffffff;
+  --text:#0d1220;
+  --muted:#5b657c;
+  --line:#e3e8f2;
+  --brand:#2f5bff;
+  --brand-2:#7b3ff2;
+  --shadow:0 10px 30px rgba(15,25,60,.08);
+  --radius:16px;
+  --max:1120px;
+}
+html[data-theme="dark"]{
+  --bg:#0b0f1a;
+  --bg-alt:#111726;
+  --card:#141b2c;
+  --text:#eef2fb;
+  --muted:#9aa6bf;
+  --line:#232c42;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:'Inter',system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3{font-family:'Sora',system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(2.1rem,5.5vw,3.6rem);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(1.6rem,3.5vw,2.4rem);font-weight:700;letter-spacing:-.01em}
+h3{font-size:1.15rem;font-weight:600}
+p{margin:0 0 1rem}
+a{color:inherit}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+.lead{color:var(--muted);font-size:1.08rem;max-width:62ch}
+
+/* ---------- Header ---------- */
+header{
+  position:sticky;top:0;z-index:50;
+  background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Sora';font-weight:800;font-size:1.12rem;text-decoration:none;letter-spacing:-.02em}
+.logo-mark{
+  width:32px;height:32px;border-radius:9px;flex:0 0 32px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+}
+.nav-links{display:flex;align-items:center;gap:28px}
+.nav-links a{text-decoration:none;font-size:.94rem;font-weight:500;color:var(--muted);transition:color .15s}
+.nav-links a:hover{color:var(--text)}
+.nav-actions{display:flex;align-items:center;gap:12px}
+.theme-btn{
+  background:none;border:1px solid var(--line);border-radius:10px;
+  width:38px;height:38px;cursor:pointer;color:var(--text);font-size:1rem;
+  display:grid;place-items:center;transition:border-color .15s
+}
+.theme-btn:hover{border-color:var(--brand)}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:8px;color:var(--text)}
+.burger span{display:block;width:22px;height:2px;background:currentColor;margin:5px 0;transition:.25s}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-block;padding:13px 26px;border-radius:12px;
+  font-weight:600;font-size:.95rem;text-decoration:none;cursor:pointer;border:0;
+  transition:transform .15s, box-shadow .15s, background .15s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 6px 18px rgba(47,91,255,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(47,91,255,.36)}
+.btn-ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand)}
+
+/* ---------- Hero ---------- */
+.hero{
+  padding:96px 0 88px;
+  background:
+    radial-gradient(1000px 460px at 78% -8%, rgba(123,63,242,.16), transparent 62%),
+    radial-gradient(760px 380px at 8% 8%, rgba(47,91,255,.14), transparent 60%);
+}
+.badge{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:6px 14px;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);font-size:.82rem;font-weight:500;color:var(--muted);margin-bottom:22px
+}
+.badge::before{content:"";width:7px;height:7px;border-radius:50%;background:#22c55e}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.hero-stats{display:flex;gap:44px;flex-wrap:wrap;margin-top:56px;padding-top:32px;border-top:1px solid var(--line)}
+.stat-num{font-family:'Sora';font-size:2rem;font-weight:800;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;line-height:1.1}
+.stat-lbl{font-size:.88rem;color:var(--muted)}
+
+/* ---------- Grid / cards ---------- */
+.alt{background:var(--bg-alt)}
+.grid{display:grid;gap:22px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:30px;transition:transform .18s, box-shadow .18s, border-color .18s
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:transparent}
+.card p{color:var(--muted);font-size:.95rem;margin:0}
+.icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,rgba(47,91,255,.12),rgba(123,63,242,.12));
+  font-size:1.35rem;margin-bottom:18px
+}
+.sec-head{margin-bottom:48px}
+
+/* ---------- Proceso ---------- */
+.steps{counter-reset:s;display:grid;gap:20px;grid-template-columns:repeat(4,1fr)}
+.step{position:relative;padding-top:52px}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  position:absolute;top:0;left:0;
+  font-family:'Sora';font-size:1.5rem;font-weight:800;
+  color:transparent;-webkit-background-clip:text;background-clip:text;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2))
+}
+.step h3{margin-bottom:.35em}
+.step p{color:var(--muted);font-size:.94rem;margin:0}
+
+/* ---------- Contacto ---------- */
+form{display:grid;gap:16px;max-width:560px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{font-size:.88rem;font-weight:600;display:block;margin-bottom:6px}
+input,textarea,select{
+  width:100%;padding:13px 15px;border-radius:11px;
+  border:1px solid var(--line);background:var(--bg);color:var(--text);
+  font-family:inherit;font-size:.95rem;transition:border-color .15s
+}
+input:focus,textarea:focus,select:focus{outline:0;border-color:var(--brand)}
+textarea{resize:vertical;min-height:120px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.contact-item{display:flex;gap:14px;margin-bottom:24px}
+.contact-item .icon{width:40px;height:40px;flex:0 0 40px;font-size:1.1rem;margin:0}
+.contact-item strong{display:block;font-size:.95rem}
+.contact-item span{color:var(--muted);font-size:.92rem}
+
+/* ---------- Footer ---------- */
+footer{border-top:1px solid var(--line);padding:44px 0;background:var(--bg-alt)}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;
+  color:var(--muted);font-size:.88rem}
+.foot a{text-decoration:none}
+.foot a:hover{color:var(--text)}
+
+/* ---------- Responsive ---------- */
+@media(max-width:900px){
+  .g3,.steps{grid-template-columns:repeat(2,1fr)}
+  .contact-grid{grid-template-columns:1fr;gap:40px}
+}
+@media(max-width:768px){
+  section{padding:64px 0}
+  .hero{padding:64px 0 56px}
+  .burger{display:block}
+  .nav-links{
+    position:fixed;inset:68px 0 auto 0;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:var(--bg);border-bottom:1px solid var(--line);
+    padding:8px 24px 24px;
+    transform:translateY(-140%);transition:transform .3s ease;
+  }
+  .nav-links.open{transform:translateY(0)}
+  .nav-links a{padding:14px 0;border-bottom:1px solid var(--line);font-size:1rem}
+  .hero-stats{gap:28px}
+}
+@media(max-width:560px){
+  .g3,.g2,.steps,.row{grid-template-columns:1fr}
+  .hero-cta .btn{width:100%;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo"><span class="logo-mark">D</span>DigMarketNow</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#servicios">Servicios</a>
+      <a href="#proceso">Cómo trabajamos</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-btn" id="themeBtn" aria-label="Cambiar tema">🌙</button>
+      <button class="burger" id="burger" aria-label="Menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="badge">Aceptando nuevos proyectos</span>
+    <h1>Marketing digital que se<br>mide en resultados</h1>
+    <p class="lead">Ayudamos a empresas y profesionales a conseguir más clientes online. Estrategia, ejecución y reportes claros: sin humo, sin métricas de vanidad.</p>
+    <div class="hero-cta">
+      <a href="#contacto" class="btn btn-primary">Solicitar diagnóstico gratuito</a>
+      <a href="#servicios" class="btn btn-ghost">Ver servicios</a>
+    </div>
+    <div class="hero-stats">
+      <div><div class="stat-num">+120</div><div class="stat-lbl">Campañas gestionadas</div></div>
+      <div><div class="stat-num">3.4×</div><div class="stat-lbl">ROI promedio</div></div>
+      <div><div class="stat-num">98%</div><div class="stat-lbl">Clientes que renuevan</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="servicios" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Servicios</h2>
+      <p class="lead">Todo lo que tu negocio necesita para crecer online, bajo un mismo equipo.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card">
+        <div class="icon">🔍</div>
+        <h3>SEO y posicionamiento</h3>
+        <p>Auditoría técnica, investigación de palabras clave y contenido optimizado para que te encuentren en Google sin pagar por cada clic.</p>
+      </div>
+      <div class="card">
+        <div class="icon">📱</div>
+        <h3>Redes sociales</h3>
+        <p>Gestión de Instagram, Facebook, TikTok y LinkedIn: calendario de contenidos, diseño, publicación y comunidad.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🎯</div>
+        <h3>Publicidad online</h3>
+        <p>Campañas en Google Ads y Meta Ads con segmentación precisa, optimización semanal y control real del costo por cliente.</p>
+      </div>
+      <div class="card">
+        <div class="icon">💻</div>
+        <h3>Diseño y desarrollo web</h3>
+        <p>Sitios y landing pages rápidos, adaptados a móvil y pensados para convertir visitas en consultas.</p>
+      </div>
+      <div class="card">
+        <div class="icon">✉️</div>
+        <h3>Email marketing</h3>
+        <p>Newsletters y automatizaciones que mantienen tu marca presente y recuperan clientes que quedaron a mitad de camino.</p>
+      </div>
+      <div class="card">
+        <div class="icon">📊</div>
+        <h3>Analítica y reportes</h3>
+        <p>Google Analytics, píxeles y paneles a medida. Cada mes sabés exactamente qué funcionó y en qué se invirtió.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="proceso">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Cómo trabajamos</h2>
+      <p class="lead">Un proceso simple y transparente, desde la primera charla hasta los resultados.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>Diagnóstico</h3>
+        <p>Analizamos tu situación actual, tu competencia y dónde están las oportunidades reales.</p>
+      </div>
+      <div class="step">
+        <h3>Estrategia</h3>
+        <p>Definimos objetivos medibles, canales y presupuesto. Te presentamos un plan claro antes de empezar.</p>
+      </div>
+      <div class="step">
+        <h3>Ejecución</h3>
+        <p>Producimos, publicamos y optimizamos. Vos seguís con tu negocio, nosotros con las campañas.</p>
+      </div>
+      <div class="step">
+        <h3>Medición</h3>
+        <p>Reporte mensual con números concretos y los ajustes del período siguiente.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="nosotros" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Por qué DigMarketNow</h2>
+    </div>
+    <div class="grid g2">
+      <div class="card">
+        <div class="icon">🤝</div>
+        <h3>Un interlocutor, no un ticket</h3>
+        <p>Trabajás siempre con la misma persona, que conoce tu negocio y te responde. Nada de pasar de área en área.</p>
+      </div>
+      <div class="card">
+        <div class="icon">📈</div>
+        <h3>Métricas que importan</h3>
+        <p>No medimos likes: medimos consultas, ventas y costo de adquisición. Si algo no rinde, se cambia.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🧩</div>
+        <h3>A medida, no enlatado</h3>
+        <p>No aplicamos la misma receta a todos. Cada plan se arma según tu rubro, tu presupuesto y tu punto de partida.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🔓</div>
+        <h3>Sin ataduras</h3>
+        <p>Las cuentas publicitarias, el dominio y los accesos son tuyos. Si un día te vas, te llevás todo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Hablemos de tu proyecto</h2>
+      <p class="lead">Contanos qué necesitás y te respondemos en menos de 24 horas hábiles con un diagnóstico inicial sin costo.</p>
+    </div>
+    <div class="contact-grid">
+      <form action="https://formspree.io/f/TU_ENDPOINT" method="POST">
+        <div class="row">
+          <div>
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" required>
+          </div>
+          <div>
+            <label for="empresa">Empresa</label>
+            <input type="text" id="empresa" name="empresa">
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div>
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono">
+          </div>
+        </div>
+        <div>
+          <label for="servicio">¿Qué te interesa?</label>
+          <select id="servicio" name="servicio">
+            <option>Todavía no lo tengo claro</option>
+            <option>SEO y posicionamiento</option>
+            <option>Redes sociales</option>
+            <option>Publicidad online</option>
+            <option>Diseño y desarrollo web</option>
+            <option>Email marketing</option>
+            <option>Analítica y reportes</option>
+          </select>
+        </div>
+        <div>
+          <label for="mensaje">Contanos brevemente tu situación</label>
+          <textarea id="mensaje" name="mensaje" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Enviar consulta</button>
+      </form>
+
+      <div>
+        <div class="contact-item">
+          <div class="icon">✉️</div>
+          <div><strong>Email</strong><span>hola@digmarketnow.com</span></div>
+        </div>
+        <div class="contact-item">
+          <div class="icon">📞</div>
+          <div><strong>Teléfono / WhatsApp</strong><span>+00 000 000 000</span></div>
+        </div>
+        <div class="contact-item">
+          <div class="icon">🕒</div>
+          <div><strong>Horario</strong><span>Lunes a viernes, 9 a 18 h</span></div>
+        </div>
+        <div class="contact-item">
+          <div class="icon">📍</div>
+          <div><strong>Ubicación</strong><span>Trabajamos 100% online con clientes de todo el mundo</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div>© <span id="year">2026</span> DigMarketNow. Todos los derechos reservados.</div>
+    <div><a href="#servicios">Servicios</a> · <a href="#contacto">Contacto</a></div>
+  </div>
+</footer>
+
+<script>
+// Tema claro/oscuro
+const root = document.documentElement;
+const themeBtn = document.getElementById('themeBtn');
+const saved = localStorage.getItem('theme');
+const initial = saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+setTheme(initial);
+themeBtn.addEventListener('click', () => {
+  setTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+});
+function setTheme(t){
+  root.setAttribute('data-theme', t);
+  themeBtn.textContent = t === 'dark' ? '☀️' : '🌙';
+  localStorage.setItem('theme', t);
+}
+
+// Menú hamburguesa
+const burger = document.getElementById('burger');
+const navLinks = document.getElementById('navLinks');
+burger.addEventListener('click', () => {
+  const open = navLinks.classList.toggle('open');
+  burger.classList.toggle('open', open);
+  burger.setAttribute('aria-expanded', open);
+});
+navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  navLinks.classList.remove('open');
+  burger.classList.remove('open');
+  burger.setAttribute('aria-expanded', 'false');
+}));
+
+// Scroll suave
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const t = document.querySelector(a.getAttribute('href'));
+    if (t) { e.preventDefault(); t.scrollIntoView({behavior:'smooth'}); }
+  });
+});
+
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
 
